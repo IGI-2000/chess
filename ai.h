@@ -213,4 +213,4 @@ Move bot_pick_move(const GameState& gs, Color bot_color) {
     return best_move;
 }
 
-#endif // AI_H
+#endif

@@ -297,4 +297,4 @@ void draw_status(const GameState& gs) {
               PANEL_X + 10, BOARD_OFFSET_Y + BOARD_PX + 10);
 }
 
-#endif // BOARD_H
+#endif

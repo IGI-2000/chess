@@ -145,7 +145,7 @@ void draw_mode_label(const GameState& gs) {
 // Slow down Bot vs Bot so it's watchable (one move every N frames)
 
 int bot_vs_bot_timer = 0;
-const int BOT_VS_BOT_DELAY = 40;   // frames between moves (~0.6s at 60fps)
+const int BOT_VS_BOT_DELAY = 40;   // frames between moves
 
 // ── Main ───────────────────────────────────────────────────────────────────
 

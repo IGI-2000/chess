@@ -174,4 +174,4 @@ GameMode handle_menu_click(const MenuState& ms, double mx, double my) {
     return GameMode::NONE;
 }
 
-#endif // MENU_H
+#endif

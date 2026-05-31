@@ -86,4 +86,4 @@ struct GameState {
     Move       pending_promo_move;
 };
 
-#endif // TYPES_H
+#endif

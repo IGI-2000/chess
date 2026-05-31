@@ -406,4 +406,4 @@ void undo_last_move(GameState& gs) {
     update_status(gs);
 }
 
-#endif // MOVES_H
+#endif
